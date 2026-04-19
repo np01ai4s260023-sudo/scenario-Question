@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"<Unnamed>","l":"BankAccount"},{"p":"<Unnamed>","l":"FixedDepositNIB"},{"p":"<Unnamed>","l":"GPAConverter"},{"p":"<Unnamed>","l":"MiniBookCorner"}];updateSearchResults();
